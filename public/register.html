@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration</title>
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+    <a class="top-link" href="index.html">← Back to Store</a>
+
+    <main class="signin-card">
+        <img src="LOGO.png" alt="Nordic Cross Logo">
+        <h1>Nordic Cross Optician</h1>
+        <h2>Registration Form</h2>
+
+        <form id="registerForm" onsubmit="return registerUser()">
+            <div class="field">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Enter an Username" required>
+            </div>
+            <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="field">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Password (min 8 characters)" minlength="8" required>
+            </div>
+
+            <button type="submit">Register</button>
+            <p id="message"></p>
+        </form>
+
+        <div class="smallbtn">
+            <p>Already registered? <a href="login.html">Login here</a></p>
+        </div>
+        <script src="js/register.js"></script>
+</body>
+
+</html>

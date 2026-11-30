@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nordic Cross Optician</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <!-- Navigation bar -->
+    <nav>
+        <div>
+            <img src="LOGO.png" alt="Nordic Cross Logo">
+            <strong>Nordic Cross Optician</strong>
+        </div>
+        <div id="nav-links">
+            <!-- Shopping cart link is hidden when the user is logged out -->
+            <a href="cart.html" id="nav-cart">Cart<span id="cart-count"></span></a>
+            <!-- Authentication links -->
+            <a href="login.html" id="nav-login">Log in</a>
+            <a href="register.html" id="nav-register">Register</a>
+            <a href="#" id="nav-logout" onclick="logout()">Log out</a>
+        </div>
+    </nav>
+    <!-- Main product catalogue container -->
+    <div class="container">
+        <h1>Our Catalog</h1>
+        <div id="products" class="products-grid"></div>
+    </div>
+    <!-- Load the script that retrieves products and manages the shopping cart -->
+    <script src="js/products.js"></script>
+
+</body>
+
+</html>

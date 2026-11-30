@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #e1ecf7;
+    color: #323131;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+/* ==== HOME LINK =====
+Top link to return to the store */
+.top-link {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #123d61;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.top-link:hover {
+    text-decoration: underline;
+}
+
+/* ==== MAIN ====
+    White card container */
+.signin-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.signin-card img {
+    display: flex;
+    margin: auto;
+    width: auto;
+    height: 80px;
+}
+
+.signin-card h1 {
+    font-size: xx-large;
+    color: #0d385c;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.signin-card h2 {
+    font-size: large;
+    font-weight: 500;
+    color: rgb(67, 67, 67);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.signin-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ==== FORM FIELDS ==== */
+.field {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    width: 100%;
+}
+
+.field label {
+    color: #454141;
+    font-size: medium;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.field input,
+.field select {
+    padding: 10px 12px;
+    border: 1px solid #cfc5c5;
+    border-radius: 6px;
+    font-size: medium;
+    font-family: inherit;
+    transition: border-color 0.3s, border-shadow 0.3s;
+}
+
+.field input:focus,
+.field select:focus {
+    outline: none;
+    border-color: #2078b3;
+}
+
+
+
+/* ====== Submit Button ===== */
+.signin-card button {
+    margin-top: 10px;
+    padding: 12px;
+    background: #0d385c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: large;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.signin-card button:hover {
+    background: #2078b3;
+}
+
+.smallbtn {
+    margin: 10px;
+    text-align: center;
+}
+
+/* ERROR AND SUCESS MESSAGES */
+#message {
+    color: #c0392b;
+    font-weight: bold;
+    text-align: center;
+}

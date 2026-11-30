@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Nordic Cross Optician</title>
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+
+<body>
+    <nav>
+        <div>
+            <img src="LOGO.png" alt="Nordic Cross Logo">
+            <strong>Nordic Cross Optician</strong>
+        </div>
+        <div>
+            <a href="index.html">Continue Shopping</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Shopping cart product list -->
+        <div class="cart-items">
+            <h2>Your Cart</h2>
+            <div id="cart-list"></div>
+        </div>
+        <!-- Order summary and checkout button -->
+        <div class="cart-summary">
+            <h3>Order Summary</h3>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="subtotal">€0.00</span>
+            </div>
+
+            <div class="summary-row summary-total">
+                <span>Total</span>
+                <span id="total">€0.00</span>
+            </div>
+
+            <button class="btn-checkout" onclick="checkout()">Checkout</button>
+            <!-- Confirmation message (hidden by default) -->
+            <div id="confirmation"></div>
+        </div>
+    </div>
+
+    <script src="js/cart.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nordic Cross Optician - Login</title>
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+    <a class="top-link" href="index.html">← Back to Store</a>
+
+    <main class="signin-card">
+        <img src="LOGO.png" alt="Nordic Cross Logo">
+        <h1>Nordic Cross Optician</h1>
+        <h2>Welcome - Sign in to continue</h2>
+
+        <form id="signin" onsubmit="return signIn()">
+            <div class="field">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Username">
+            </div>
+            <div class="field">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Password">
+            </div>
+            <button type="submit" id="btn-signin">Enter</button>
+            <p id="message"></p>
+        </form>
+
+        <div class="smallbtn">
+            <p>Don't you have an account? <a href="register.html">Register</a></p>
+        </div>
+    </main>
+
+    <script src="js/login.js"></script>
+</body>
+
+</html>
